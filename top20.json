@@ -1,6 +1,19 @@
 [
   {
     "position": 1,
+    "title": "Sexo Nama (feat. De La Rose)",
+    "artist": "Anuel AA",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/100x100bb.jpg",
+    "genre": "Latina",
+    "countries": [
+      "mx",
+      "us"
+    ],
+    "score": 386.0,
+    "release_date": "2026-11-26"
+  },
+  {
+    "position": 2,
     "title": "ATRAVESAO",
     "artist": "Rey Quinto & Peso Pluma",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4a/cb/70/4acb70a7-1dab-7ec5-4e03-a69ffd7dd150/1200220429264.jpg/100x100bb.jpg",
@@ -12,19 +25,20 @@
     "release_date": "2026-11-19"
   },
   {
-    "position": 2,
-    "title": "Sexo Nama (feat. De La Rose)",
-    "artist": "Anuel AA",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/100x100bb.jpg",
+    "position": 3,
+    "title": "BbY WOW",
+    "artist": "KAROL G, Judeline & rusowsky",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2b/66/b2/2b66b26c-ab23-faa1-c4ee-06fa2cce8f76/26UM1IM00558.rgb.jpg/100x100bb.jpg",
     "genre": "Latina",
     "countries": [
-      "mx"
+      "mx",
+      "us"
     ],
-    "score": 363.0,
-    "release_date": "2026-11-26"
+    "score": 354.5,
+    "release_date": "2026-08-05"
   },
   {
-    "position": 3,
+    "position": 4,
     "title": "Neblina (feat. Ovy On the Drums)",
     "artist": "Anuel AA",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/100x100bb.jpg",
@@ -36,7 +50,7 @@
     "release_date": "2026-11-26"
   },
   {
-    "position": 4,
+    "position": 5,
     "title": "Instagram (feat. Blessd & Wisin)",
     "artist": "Anuel AA",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/100x100bb.jpg",
@@ -44,11 +58,11 @@
     "countries": [
       "mx"
     ],
-    "score": 343.0,
+    "score": 344.0,
     "release_date": "2026-11-26"
   },
   {
-    "position": 5,
+    "position": 6,
     "title": "Suzuki",
     "artist": "Fuerza Regida",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/100x100bb.jpg",
@@ -60,7 +74,7 @@
     "release_date": "2026-10-08"
   },
   {
-    "position": 6,
+    "position": 7,
     "title": "Olimpo",
     "artist": "Neton Vega & Fuerza Regida",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fa/91/0e/fa910ef9-5a70-973e-1b2c-27f34dd4e536/1963625111737_cover.jpg/100x100bb.jpg",
@@ -72,7 +86,7 @@
     "release_date": "2026-10-23"
   },
   {
-    "position": 7,
+    "position": 8,
     "title": "Los Diablos",
     "artist": "Anuel AA, Cosculluela & Chris Jedi",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/100x100bb.jpg",
@@ -80,11 +94,11 @@
     "countries": [
       "mx"
     ],
-    "score": 340.0,
+    "score": 339.0,
     "release_date": "2026-11-26"
   },
   {
-    "position": 8,
+    "position": 9,
     "title": "Bichote",
     "artist": "Anuel AA",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/100x100bb.jpg",
@@ -96,7 +110,7 @@
     "release_date": "2026-11-26"
   },
   {
-    "position": 9,
+    "position": 10,
     "title": "Drogas y Depresion",
     "artist": "Anuel AA",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/100x100bb.jpg",
@@ -108,7 +122,7 @@
     "release_date": "2026-11-26"
   },
   {
-    "position": 10,
+    "position": 11,
     "title": "OLIVIA LA FLAKA",
     "artist": "Natanael Cano, Tito Double P, Victor Mendivil & Ovi",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/70/b4/32/70b4321e-d887-b60c-c413-50513d7a5585/196874816158.jpg/100x100bb.jpg",
@@ -120,7 +134,7 @@
     "release_date": "2026-09-24"
   },
   {
-    "position": 11,
+    "position": 12,
     "title": "Odio Cuando Te Vas",
     "artist": "Anuel AA",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/100x100bb.jpg",
@@ -128,11 +142,11 @@
     "countries": [
       "mx"
     ],
-    "score": 306.0,
+    "score": 305.0,
     "release_date": "2026-11-26"
   },
   {
-    "position": 12,
+    "position": 13,
     "title": "Tal Vez Un Ignorante Fui (feat. ROA)",
     "artist": "Anuel AA",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/100x100bb.jpg",
@@ -144,7 +158,7 @@
     "release_date": "2026-11-26"
   },
   {
-    "position": 13,
+    "position": 14,
     "title": "Se Toco El T#tito Con Mi Gl*ck",
     "artist": "Anuel AA",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/100x100bb.jpg",
@@ -152,20 +166,8 @@
     "countries": [
       "mx"
     ],
-    "score": 296.0,
+    "score": 295.0,
     "release_date": "2026-11-26"
-  },
-  {
-    "position": 14,
-    "title": "BbY WOW",
-    "artist": "KAROL G, Judeline & rusowsky",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2b/66/b2/2b66b26c-ab23-faa1-c4ee-06fa2cce8f76/26UM1IM00558.rgb.jpg/100x100bb.jpg",
-    "genre": "Latina",
-    "countries": [
-      "mx"
-    ],
-    "score": 294.0,
-    "release_date": "2026-08-05"
   },
   {
     "position": 15,
@@ -176,7 +178,7 @@
     "countries": [
       "mx"
     ],
-    "score": 294.0,
+    "score": 293.0,
     "release_date": "2026-10-22"
   },
   {
@@ -193,6 +195,31 @@
   },
   {
     "position": 17,
+    "title": "Flower In A Hurricane [From GTAVI: Original Score]",
+    "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/af/23/54/af235448-23b3-a3bf-0738-87f6c44a4bbc/5056556187486_cover.jpg/100x100bb.jpg",
+    "genre": "Global",
+    "countries": [
+      "mx",
+      "us"
+    ],
+    "score": 230.0,
+    "release_date": "2026-10-15"
+  },
+  {
+    "position": 18,
+    "title": "LUV DAT.",
+    "artist": "YFN Lucci, Belly Gang Kushington & Breskii",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2f/bd/3d/2fbd3d09-9921-3b10-ed16-6de7f0b1775e/075679546210.jpg/100x100bb.jpg",
+    "genre": "Global",
+    "countries": [
+      "us"
+    ],
+    "score": 216.0,
+    "release_date": "2026-11-19"
+  },
+  {
+    "position": 19,
     "title": "Niña Mafia",
     "artist": "Victor Mendivil",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a6/d8/31/a6d831af-322c-57e3-a470-5acc23dd84c1/1963625067621_cover.jpg/100x100bb.jpg",
@@ -204,7 +231,7 @@
     "release_date": "2026-10-22"
   },
   {
-    "position": 18,
+    "position": 20,
     "title": "FES",
     "artist": "Victor Mendivil & Omar Camacho",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a6/d8/31/a6d831af-322c-57e3-a470-5acc23dd84c1/1963625067621_cover.jpg/100x100bb.jpg",
@@ -213,30 +240,6 @@
       "mx"
     ],
     "score": 200.0,
-    "release_date": "2026-10-22"
-  },
-  {
-    "position": 19,
-    "title": "INCREIBLE (feat. Tito Double P)",
-    "artist": "Rey Quinto",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4a/cb/70/4acb70a7-1dab-7ec5-4e03-a69ffd7dd150/1200220429264.jpg/100x100bb.jpg",
-    "genre": "Global",
-    "countries": [
-      "mx"
-    ],
-    "score": 191.0,
-    "release_date": "2026-11-19"
-  },
-  {
-    "position": 20,
-    "title": "Cansada",
-    "artist": "Victor Mendivil & Victoria Mendivil",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a6/d8/31/a6d831af-322c-57e3-a470-5acc23dd84c1/1963625067621_cover.jpg/100x100bb.jpg",
-    "genre": "Global",
-    "countries": [
-      "mx"
-    ],
-    "score": 187.0,
     "release_date": "2026-10-22"
   }
 ]
