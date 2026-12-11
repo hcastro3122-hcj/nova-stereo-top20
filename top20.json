@@ -1,1 +1,248 @@
-[]
+[
+  {
+    "position": 1,
+    "title": "BbY WOW",
+    "artist": "KAROL G, Judeline & rusowsky",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2b/66/b2/2b66b26c-ab23-faa1-c4ee-06fa2cce8f76/26UM1IM00558.rgb.jpg/100x100bb.jpg",
+    "genre": "Latina",
+    "countries": [
+      "cr",
+      "mx",
+      "us"
+    ],
+    "score": 423.67,
+    "release_date": "2026-08-05"
+  },
+  {
+    "position": 2,
+    "title": "Sexo Nama (feat. De La Rose)",
+    "artist": "Anuel AA",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/100x100bb.jpg",
+    "genre": "Latina",
+    "countries": [
+      "cr",
+      "mx"
+    ],
+    "score": 389.5,
+    "release_date": "2026-11-26"
+  },
+  {
+    "position": 3,
+    "title": "Por Mujeres Cómo Tú",
+    "artist": "Fuerza Regida",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/19/4a/16/194a16c4-9aa7-3292-b967-a7545adb1552/196875011347.jpg/100x100bb.jpg",
+    "genre": "Latina",
+    "countries": [
+      "cr",
+      "mx"
+    ],
+    "score": 387.5,
+    "release_date": "2026-12-03"
+  },
+  {
+    "position": 4,
+    "title": "La Noche Perfecta",
+    "artist": "Fuerza Regida & Neton Vega",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/19/4a/16/194a16c4-9aa7-3292-b967-a7545adb1552/196875011347.jpg/100x100bb.jpg",
+    "genre": "Latina",
+    "countries": [
+      "mx"
+    ],
+    "score": 380.0,
+    "release_date": "2026-12-03"
+  },
+  {
+    "position": 5,
+    "title": "Es de Tejas",
+    "artist": "Fuerza Regida",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/19/4a/16/194a16c4-9aa7-3292-b967-a7545adb1552/196875011347.jpg/100x100bb.jpg",
+    "genre": "Latina",
+    "countries": [
+      "mx"
+    ],
+    "score": 378.0,
+    "release_date": "2026-12-03"
+  },
+  {
+    "position": 6,
+    "title": "Y Todo Para Qué",
+    "artist": "Fuerza Regida",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/19/4a/16/194a16c4-9aa7-3292-b967-a7545adb1552/196875011347.jpg/100x100bb.jpg",
+    "genre": "Latina",
+    "countries": [
+      "mx"
+    ],
+    "score": 373.0,
+    "release_date": "2026-12-03"
+  },
+  {
+    "position": 7,
+    "title": "Suzuki",
+    "artist": "Fuerza Regida",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/100x100bb.jpg",
+    "genre": "Latina",
+    "countries": [
+      "cr",
+      "mx"
+    ],
+    "score": 370.5,
+    "release_date": "2026-10-08"
+  },
+  {
+    "position": 8,
+    "title": "Sentimental",
+    "artist": "Fuerza Regida",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/19/4a/16/194a16c4-9aa7-3292-b967-a7545adb1552/196875011347.jpg/100x100bb.jpg",
+    "genre": "Latina",
+    "countries": [
+      "mx"
+    ],
+    "score": 369.0,
+    "release_date": "2026-12-03"
+  },
+  {
+    "position": 9,
+    "title": "Marc Anthony",
+    "artist": "Anuel AA",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/100x100bb.jpg",
+    "genre": "Tropical",
+    "countries": [
+      "cr"
+    ],
+    "score": 368.0,
+    "release_date": "2026-11-26"
+  },
+  {
+    "position": 10,
+    "title": "Para Que Regreses",
+    "artist": "Fuerza Regida & Calle 24",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/19/4a/16/194a16c4-9aa7-3292-b967-a7545adb1552/196875011347.jpg/100x100bb.jpg",
+    "genre": "Latina",
+    "countries": [
+      "mx"
+    ],
+    "score": 366.0,
+    "release_date": "2026-12-03"
+  },
+  {
+    "position": 11,
+    "title": "Vuelve",
+    "artist": "Anuel AA",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/43/2c/c3/432cc3a0-debd-4cec-67a1-8b3720402308/885288743814.jpg/100x100bb.jpg",
+    "genre": "Latina",
+    "countries": [
+      "cr",
+      "mx"
+    ],
+    "score": 365.5,
+    "release_date": "2026-10-09"
+  },
+  {
+    "position": 12,
+    "title": "ATRAVESAO",
+    "artist": "Rey Quinto & Peso Pluma",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4a/cb/70/4acb70a7-1dab-7ec5-4e03-a69ffd7dd150/1200220429264.jpg/100x100bb.jpg",
+    "genre": "Latina",
+    "countries": [
+      "mx"
+    ],
+    "score": 362.0,
+    "release_date": "2026-11-19"
+  },
+  {
+    "position": 13,
+    "title": "El Próximo Viernes",
+    "artist": "Fuerza Regida",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/19/4a/16/194a16c4-9aa7-3292-b967-a7545adb1552/196875011347.jpg/100x100bb.jpg",
+    "genre": "Latina",
+    "countries": [
+      "mx"
+    ],
+    "score": 360.0,
+    "release_date": "2026-12-03"
+  },
+  {
+    "position": 14,
+    "title": "Se Tocó El T#tito Con Mi Gl*ck",
+    "artist": "Anuel AA",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/100x100bb.jpg",
+    "genre": "Latina",
+    "countries": [
+      "cr"
+    ],
+    "score": 358.0,
+    "release_date": "2026-11-26"
+  },
+  {
+    "position": 15,
+    "title": "Piensa en Mí",
+    "artist": "Fuerza Regida",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/19/4a/16/194a16c4-9aa7-3292-b967-a7545adb1552/196875011347.jpg/100x100bb.jpg",
+    "genre": "Latina",
+    "countries": [
+      "mx"
+    ],
+    "score": 357.0,
+    "release_date": "2026-12-03"
+  },
+  {
+    "position": 16,
+    "title": "Los Diablos",
+    "artist": "Anuel AA, Cosculluela & Chris Jedi",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/100x100bb.jpg",
+    "genre": "Latina",
+    "countries": [
+      "cr"
+    ],
+    "score": 356.0,
+    "release_date": "2026-11-26"
+  },
+  {
+    "position": 17,
+    "title": "VOGUE (feat. Tame Impala & FKA twigs)",
+    "artist": "Don Toliver",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/100x100bb.jpg",
+    "genre": "Global",
+    "countries": [
+      "us"
+    ],
+    "score": 256.0,
+    "release_date": "2026-12-03"
+  },
+  {
+    "position": 18,
+    "title": "MSG (feat. SZA)",
+    "artist": "Don Toliver",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/100x100bb.jpg",
+    "genre": "Global",
+    "countries": [
+      "us"
+    ],
+    "score": 253.0,
+    "release_date": "2026-12-03"
+  },
+  {
+    "position": 19,
+    "title": "CENTERSTAGE",
+    "artist": "Don Toliver",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/100x100bb.jpg",
+    "genre": "Global",
+    "countries": [
+      "us"
+    ],
+    "score": 251.0,
+    "release_date": "2026-12-03"
+  },
+  {
+    "position": 20,
+    "title": "$100,000,000",
+    "artist": "Don Toliver",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/100x100bb.jpg",
+    "genre": "Global",
+    "countries": [
+      "us"
+    ],
+    "score": 248.0,
+    "release_date": "2026-12-03"
+  }
+]
