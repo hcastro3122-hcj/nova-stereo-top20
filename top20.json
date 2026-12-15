@@ -25,6 +25,18 @@
   },
   {
     "position": 3,
+    "title": "Marc Anthony",
+    "artist": "Anuel AA",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/100x100bb.jpg",
+    "genre": "Tropical",
+    "countries": [
+      "cr"
+    ],
+    "score": 355.0,
+    "release_date": "2026-11-26"
+  },
+  {
+    "position": 4,
     "title": "Neblina (feat. Ovy On the Drums)",
     "artist": "Anuel AA",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/100x100bb.jpg",
@@ -36,7 +48,7 @@
     "release_date": "2026-11-26"
   },
   {
-    "position": 4,
+    "position": 5,
     "title": "Los Diablos",
     "artist": "Anuel AA, Cosculluela & Chris Jedi",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/100x100bb.jpg",
@@ -48,7 +60,7 @@
     "release_date": "2026-11-26"
   },
   {
-    "position": 5,
+    "position": 6,
     "title": "Instagram (feat. Blessd & Wisin)",
     "artist": "Anuel AA",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/100x100bb.jpg",
@@ -60,19 +72,20 @@
     "release_date": "2026-11-26"
   },
   {
-    "position": 6,
-    "title": "Marc Anthony",
-    "artist": "Anuel AA",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/100x100bb.jpg",
-    "genre": "Tropical",
+    "position": 7,
+    "title": "BbY WOW",
+    "artist": "KAROL G, Judeline & rusowsky",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2b/66/b2/2b66b26c-ab23-faa1-c4ee-06fa2cce8f76/26UM1IM00558.rgb.jpg/100x100bb.jpg",
+    "genre": "Latina",
     "countries": [
-      "cr"
+      "cr",
+      "us"
     ],
-    "score": 348.0,
-    "release_date": "2026-11-26"
+    "score": 347.5,
+    "release_date": "2026-08-05"
   },
   {
-    "position": 7,
+    "position": 8,
     "title": "Tal Vez Un Ignorante Fui (feat. ROA)",
     "artist": "Anuel AA",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/100x100bb.jpg",
@@ -80,11 +93,11 @@
     "countries": [
       "cr"
     ],
-    "score": 343.0,
+    "score": 344.0,
     "release_date": "2026-11-26"
   },
   {
-    "position": 8,
+    "position": 9,
     "title": "Drogas y Depresión",
     "artist": "Anuel AA",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/100x100bb.jpg",
@@ -92,11 +105,11 @@
     "countries": [
       "cr"
     ],
-    "score": 331.0,
+    "score": 330.0,
     "release_date": "2026-11-26"
   },
   {
-    "position": 9,
+    "position": 10,
     "title": "Vuelve",
     "artist": "Anuel AA",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/43/2c/c3/432cc3a0-debd-4cec-67a1-8b3720402308/885288743814.jpg/100x100bb.jpg",
@@ -108,7 +121,7 @@
     "release_date": "2026-10-09"
   },
   {
-    "position": 10,
+    "position": 11,
     "title": "Te Imagino",
     "artist": "Myke Towers",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5e/01/e0/5e01e0f6-91a6-d923-2495-855a4610485f/1200220330331.jpg/100x100bb.jpg",
@@ -116,11 +129,11 @@
     "countries": [
       "cr"
     ],
-    "score": 321.0,
+    "score": 322.0,
     "release_date": "2026-10-21"
   },
   {
-    "position": 11,
+    "position": 12,
     "title": "Odio Cuando Te Vas",
     "artist": "Anuel AA",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/100x100bb.jpg",
@@ -128,11 +141,11 @@
     "countries": [
       "cr"
     ],
-    "score": 306.0,
+    "score": 309.0,
     "release_date": "2026-11-26"
   },
   {
-    "position": 12,
+    "position": 13,
     "title": "Bichote",
     "artist": "Anuel AA",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/100x100bb.jpg",
@@ -140,20 +153,8 @@
     "countries": [
       "cr"
     ],
-    "score": 301.0,
+    "score": 305.0,
     "release_date": "2026-11-26"
-  },
-  {
-    "position": 13,
-    "title": "BbY WOW",
-    "artist": "KAROL G, Judeline & rusowsky",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2b/66/b2/2b66b26c-ab23-faa1-c4ee-06fa2cce8f76/26UM1IM00558.rgb.jpg/100x100bb.jpg",
-    "genre": "Latina",
-    "countries": [
-      "cr"
-    ],
-    "score": 296.0,
-    "release_date": "2026-08-05"
   },
   {
     "position": 14,
@@ -164,7 +165,7 @@
     "countries": [
       "cr"
     ],
-    "score": 294.0,
+    "score": 293.0,
     "release_date": "2026-10-08"
   },
   {
@@ -176,7 +177,7 @@
     "countries": [
       "cr"
     ],
-    "score": 294.0,
+    "score": 293.0,
     "release_date": "2026-12-03"
   },
   {
@@ -205,6 +206,18 @@
   },
   {
     "position": 18,
+    "title": "VOGUE (feat. Tame Impala & FKA twigs)",
+    "artist": "Don Toliver",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/100x100bb.jpg",
+    "genre": "Global",
+    "countries": [
+      "us"
+    ],
+    "score": 251.0,
+    "release_date": "2026-12-03"
+  },
+  {
+    "position": 19,
     "title": "LNMLDM",
     "artist": "Hades66",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/75/78/eb/7578eb81-b6b9-8d1c-35cc-65c68f00858f/711641415565.jpg/100x100bb.jpg",
@@ -212,31 +225,19 @@
     "countries": [
       "cr"
     ],
-    "score": 242.0,
+    "score": 243.0,
     "release_date": "2026-12-03"
   },
   {
-    "position": 19,
-    "title": "Happy Monday (W Sound 10)",
-    "artist": "W Sound, Hades66 & Ovy On the Drums",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ab/81/e8/ab81e88c-c8e0-2624-25f0-6bf18a20b6a4/1200220345397.jpg/100x100bb.jpg",
-    "genre": "Global",
-    "countries": [
-      "cr"
-    ],
-    "score": 201.0,
-    "release_date": "2026-10-21"
-  },
-  {
     "position": 20,
-    "title": "Peli De Terror",
-    "artist": "Køddy G, THE FAVORITES & Fharid On The Beat",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b7/31/de/b731deb0-6f32-a9a4-0f3d-df33f9f8ac34/5378.jpg/100x100bb.jpg",
+    "title": "MSG (feat. SZA)",
+    "artist": "Don Toliver",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/100x100bb.jpg",
     "genre": "Global",
     "countries": [
-      "cr"
+      "us"
     ],
-    "score": 158.0,
-    "release_date": "2026-09-16"
+    "score": 241.0,
+    "release_date": "2026-12-03"
   }
 ]
