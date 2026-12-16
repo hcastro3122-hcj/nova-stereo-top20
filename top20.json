@@ -13,7 +13,7 @@
   },
   {
     "position": 2,
-    "title": "Se Tocó El T#tito Con Mi Gl*ck",
+    "title": "Neblina (feat. Ovy On the Drums)",
     "artist": "Anuel AA",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/100x100bb.jpg",
     "genre": "Latina",
@@ -25,7 +25,7 @@
   },
   {
     "position": 3,
-    "title": "Neblina (feat. Ovy On the Drums)",
+    "title": "Se Tocó El T#tito Con Mi Gl*ck",
     "artist": "Anuel AA",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/100x100bb.jpg",
     "genre": "Latina",
@@ -56,7 +56,7 @@
     "countries": [
       "cr"
     ],
-    "score": 352.0,
+    "score": 351.0,
     "release_date": "2026-11-26"
   },
   {
@@ -81,7 +81,7 @@
       "cr",
       "us"
     ],
-    "score": 347.0,
+    "score": 348.0,
     "release_date": "2026-08-05"
   },
   {
@@ -93,7 +93,7 @@
     "countries": [
       "cr"
     ],
-    "score": 341.0,
+    "score": 340.0,
     "release_date": "2026-11-26"
   },
   {
@@ -110,6 +110,18 @@
   },
   {
     "position": 10,
+    "title": "Te Imagino",
+    "artist": "Myke Towers",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5e/01/e0/5e01e0f6-91a6-d923-2495-855a4610485f/1200220330331.jpg/100x100bb.jpg",
+    "genre": "Latina",
+    "countries": [
+      "cr"
+    ],
+    "score": 323.0,
+    "release_date": "2026-10-21"
+  },
+  {
+    "position": 11,
     "title": "Vuelve",
     "artist": "Anuel AA",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/43/2c/c3/432cc3a0-debd-4cec-67a1-8b3720402308/885288743814.jpg/100x100bb.jpg",
@@ -121,18 +133,6 @@
     "release_date": "2026-10-09"
   },
   {
-    "position": 11,
-    "title": "Te Imagino",
-    "artist": "Myke Towers",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5e/01/e0/5e01e0f6-91a6-d923-2495-855a4610485f/1200220330331.jpg/100x100bb.jpg",
-    "genre": "Latina",
-    "countries": [
-      "cr"
-    ],
-    "score": 320.0,
-    "release_date": "2026-10-21"
-  },
-  {
     "position": 12,
     "title": "Odio Cuando Te Vas",
     "artist": "Anuel AA",
@@ -141,7 +141,7 @@
     "countries": [
       "cr"
     ],
-    "score": 310.0,
+    "score": 308.0,
     "release_date": "2026-11-26"
   },
   {
@@ -158,18 +158,6 @@
   },
   {
     "position": 14,
-    "title": "Por Mujeres Cómo Tú",
-    "artist": "Fuerza Regida",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/19/4a/16/194a16c4-9aa7-3292-b967-a7545adb1552/196875011347.jpg/100x100bb.jpg",
-    "genre": "Latina",
-    "countries": [
-      "cr"
-    ],
-    "score": 295.0,
-    "release_date": "2026-12-03"
-  },
-  {
-    "position": 15,
     "title": "Suzuki",
     "artist": "Fuerza Regida",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/100x100bb.jpg",
@@ -179,6 +167,18 @@
     ],
     "score": 294.0,
     "release_date": "2026-10-08"
+  },
+  {
+    "position": 15,
+    "title": "Por Mujeres Cómo Tú",
+    "artist": "Fuerza Regida",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/19/4a/16/194a16c4-9aa7-3292-b967-a7545adb1552/196875011347.jpg/100x100bb.jpg",
+    "genre": "Latina",
+    "countries": [
+      "cr"
+    ],
+    "score": 291.0,
+    "release_date": "2026-12-03"
   },
   {
     "position": 16,
@@ -201,7 +201,7 @@
     "countries": [
       "cr"
     ],
-    "score": 251.0,
+    "score": 252.0,
     "release_date": "2026-12-07"
   },
   {
@@ -213,7 +213,7 @@
     "countries": [
       "us"
     ],
-    "score": 251.0,
+    "score": 252.0,
     "release_date": "2026-12-03"
   },
   {
@@ -225,7 +225,7 @@
     "countries": [
       "cr"
     ],
-    "score": 242.0,
+    "score": 243.0,
     "release_date": "2026-12-03"
   },
   {
@@ -237,7 +237,7 @@
     "countries": [
       "us"
     ],
-    "score": 240.0,
+    "score": 241.0,
     "release_date": "2026-12-03"
   }
 ]
