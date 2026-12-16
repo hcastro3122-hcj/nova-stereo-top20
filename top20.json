@@ -13,7 +13,7 @@
   },
   {
     "position": 2,
-    "title": "Neblina (feat. Ovy On the Drums)",
+    "title": "Se Tocó El T#tito Con Mi Gl*ck",
     "artist": "Anuel AA",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/100x100bb.jpg",
     "genre": "Latina",
@@ -25,7 +25,7 @@
   },
   {
     "position": 3,
-    "title": "Se Tocó El T#tito Con Mi Gl*ck",
+    "title": "Neblina (feat. Ovy On the Drums)",
     "artist": "Anuel AA",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/100x100bb.jpg",
     "genre": "Latina",
@@ -68,7 +68,7 @@
     "countries": [
       "cr"
     ],
-    "score": 349.0,
+    "score": 348.0,
     "release_date": "2026-11-26"
   },
   {
@@ -121,18 +121,6 @@
   },
   {
     "position": 11,
-    "title": "Bichote",
-    "artist": "Anuel AA",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/100x100bb.jpg",
-    "genre": "Latina",
-    "countries": [
-      "cr"
-    ],
-    "score": 305.0,
-    "release_date": "2026-11-26"
-  },
-  {
-    "position": 12,
     "title": "Odio Cuando Te Vas",
     "artist": "Anuel AA",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/100x100bb.jpg",
@@ -144,7 +132,31 @@
     "release_date": "2026-11-26"
   },
   {
+    "position": 12,
+    "title": "Bichote",
+    "artist": "Anuel AA",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/100x100bb.jpg",
+    "genre": "Latina",
+    "countries": [
+      "cr"
+    ],
+    "score": 303.0,
+    "release_date": "2026-11-26"
+  },
+  {
     "position": 13,
+    "title": "Por Mujeres Cómo Tú",
+    "artist": "Fuerza Regida",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/19/4a/16/194a16c4-9aa7-3292-b967-a7545adb1552/196875011347.jpg/100x100bb.jpg",
+    "genre": "Latina",
+    "countries": [
+      "cr"
+    ],
+    "score": 297.0,
+    "release_date": "2026-12-03"
+  },
+  {
+    "position": 14,
     "title": "BbY WOW",
     "artist": "KAROL G, Judeline & rusowsky",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2b/66/b2/2b66b26c-ab23-faa1-c4ee-06fa2cce8f76/26UM1IM00558.rgb.jpg/100x100bb.jpg",
@@ -154,18 +166,6 @@
     ],
     "score": 296.0,
     "release_date": "2026-08-05"
-  },
-  {
-    "position": 14,
-    "title": "Por Mujeres Cómo Tú",
-    "artist": "Fuerza Regida",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/19/4a/16/194a16c4-9aa7-3292-b967-a7545adb1552/196875011347.jpg/100x100bb.jpg",
-    "genre": "Latina",
-    "countries": [
-      "cr"
-    ],
-    "score": 295.0,
-    "release_date": "2026-12-03"
   },
   {
     "position": 15,
@@ -212,7 +212,7 @@
     "countries": [
       "cr"
     ],
-    "score": 243.0,
+    "score": 244.0,
     "release_date": "2026-12-03"
   },
   {
@@ -236,7 +236,7 @@
     "countries": [
       "cr"
     ],
-    "score": 161.0,
+    "score": 162.0,
     "release_date": "2026-12-07"
   }
 ]
