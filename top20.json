@@ -10,24 +10,11 @@
       "mx",
       "us"
     ],
-    "score": 423.33,
+    "score": 423.0,
     "release_date": "2026-08-05"
   },
   {
     "position": 2,
-    "title": "Sexo Nama (feat. De La Rose)",
-    "artist": "Anuel AA",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/100x100bb.jpg",
-    "genre": "Latina",
-    "countries": [
-      "cr",
-      "mx"
-    ],
-    "score": 385.0,
-    "release_date": "2026-11-26"
-  },
-  {
-    "position": 3,
     "title": "Por Mujeres Cómo Tú",
     "artist": "Fuerza Regida",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/19/4a/16/194a16c4-9aa7-3292-b967-a7545adb1552/196875011347.jpg/100x100bb.jpg",
@@ -36,8 +23,21 @@
       "cr",
       "mx"
     ],
-    "score": 384.5,
+    "score": 386.0,
     "release_date": "2026-12-03"
+  },
+  {
+    "position": 3,
+    "title": "Sexo Nama (feat. De La Rose)",
+    "artist": "Anuel AA",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/100x100bb.jpg",
+    "genre": "Latina",
+    "countries": [
+      "cr",
+      "mx"
+    ],
+    "score": 384.0,
+    "release_date": "2026-11-26"
   },
   {
     "position": 4,
@@ -110,7 +110,7 @@
     "countries": [
       "cr"
     ],
-    "score": 356.0,
+    "score": 355.0,
     "release_date": "2026-11-26"
   },
   {
@@ -127,18 +127,6 @@
   },
   {
     "position": 11,
-    "title": "Marc Anthony",
-    "artist": "Anuel AA",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/100x100bb.jpg",
-    "genre": "Tropical",
-    "countries": [
-      "cr"
-    ],
-    "score": 354.0,
-    "release_date": "2026-11-26"
-  },
-  {
-    "position": 12,
     "title": "Los Diablos",
     "artist": "Anuel AA, Cosculluela & Chris Jedi",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/100x100bb.jpg",
@@ -146,7 +134,19 @@
     "countries": [
       "cr"
     ],
-    "score": 352.0,
+    "score": 353.0,
+    "release_date": "2026-11-26"
+  },
+  {
+    "position": 12,
+    "title": "Marc Anthony",
+    "artist": "Anuel AA",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/100x100bb.jpg",
+    "genre": "Tropical",
+    "countries": [
+      "cr"
+    ],
+    "score": 351.0,
     "release_date": "2026-11-26"
   },
   {
@@ -194,7 +194,7 @@
     "countries": [
       "cr"
     ],
-    "score": 342.0,
+    "score": 343.0,
     "release_date": "2026-11-26"
   },
   {
@@ -218,7 +218,7 @@
     "countries": [
       "us"
     ],
-    "score": 252.0,
+    "score": 250.0,
     "release_date": "2026-12-03"
   },
   {
