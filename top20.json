@@ -23,7 +23,7 @@
       "cr",
       "mx"
     ],
-    "score": 387.5,
+    "score": 388.5,
     "release_date": "2026-12-03"
   },
   {
@@ -36,7 +36,7 @@
       "cr",
       "mx"
     ],
-    "score": 386.0,
+    "score": 386.5,
     "release_date": "2026-11-26"
   },
   {
@@ -61,7 +61,7 @@
       "cr",
       "mx"
     ],
-    "score": 379.5,
+    "score": 380.5,
     "release_date": "2026-10-09"
   },
   {
@@ -103,6 +103,18 @@
   },
   {
     "position": 9,
+    "title": "Y Todo Para Qué",
+    "artist": "Fuerza Regida",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/19/4a/16/194a16c4-9aa7-3292-b967-a7545adb1552/196875011347.jpg/100x100bb.jpg",
+    "genre": "Latina",
+    "countries": [
+      "mx"
+    ],
+    "score": 356.0,
+    "release_date": "2026-12-03"
+  },
+  {
+    "position": 10,
     "title": "Neblina (feat. Ovy On the Drums)",
     "artist": "Anuel AA",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/100x100bb.jpg",
@@ -112,18 +124,6 @@
     ],
     "score": 355.0,
     "release_date": "2026-11-26"
-  },
-  {
-    "position": 10,
-    "title": "Y Todo Para Qué",
-    "artist": "Fuerza Regida",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/19/4a/16/194a16c4-9aa7-3292-b967-a7545adb1552/196875011347.jpg/100x100bb.jpg",
-    "genre": "Latina",
-    "countries": [
-      "mx"
-    ],
-    "score": 355.0,
-    "release_date": "2026-12-03"
   },
   {
     "position": 11,
@@ -139,18 +139,6 @@
   },
   {
     "position": 12,
-    "title": "Marc Anthony",
-    "artist": "Anuel AA",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/100x100bb.jpg",
-    "genre": "Tropical",
-    "countries": [
-      "cr"
-    ],
-    "score": 354.0,
-    "release_date": "2026-11-26"
-  },
-  {
-    "position": 13,
     "title": "Los Diablos",
     "artist": "Anuel AA, Cosculluela & Chris Jedi",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/100x100bb.jpg",
@@ -158,7 +146,19 @@
     "countries": [
       "cr"
     ],
-    "score": 353.0,
+    "score": 352.0,
+    "release_date": "2026-11-26"
+  },
+  {
+    "position": 13,
+    "title": "Marc Anthony",
+    "artist": "Anuel AA",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/100x100bb.jpg",
+    "genre": "Tropical",
+    "countries": [
+      "cr"
+    ],
+    "score": 352.0,
     "release_date": "2026-11-26"
   },
   {
@@ -187,15 +187,15 @@
   },
   {
     "position": 16,
-    "title": "Tal Vez Un Ignorante Fui (feat. ROA)",
-    "artist": "Anuel AA",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/100x100bb.jpg",
+    "title": "Para Que Regreses",
+    "artist": "Fuerza Regida & Calle 24",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/19/4a/16/194a16c4-9aa7-3292-b967-a7545adb1552/196875011347.jpg/100x100bb.jpg",
     "genre": "Latina",
     "countries": [
-      "cr"
+      "mx"
     ],
-    "score": 343.0,
-    "release_date": "2026-11-26"
+    "score": 342.0,
+    "release_date": "2026-12-03"
   },
   {
     "position": 17,
@@ -206,7 +206,7 @@
     "countries": [
       "cr"
     ],
-    "score": 252.0,
+    "score": 251.0,
     "release_date": "2026-12-07"
   },
   {
@@ -218,7 +218,7 @@
     "countries": [
       "us"
     ],
-    "score": 251.0,
+    "score": 250.0,
     "release_date": "2026-12-03"
   },
   {
@@ -230,7 +230,7 @@
     "countries": [
       "cr"
     ],
-    "score": 243.0,
+    "score": 242.0,
     "release_date": "2026-12-03"
   },
   {
@@ -242,7 +242,7 @@
     "countries": [
       "us"
     ],
-    "score": 240.0,
+    "score": 239.0,
     "release_date": "2026-12-03"
   }
 ]
