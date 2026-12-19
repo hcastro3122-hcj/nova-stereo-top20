@@ -9,22 +9,21 @@
       "cr",
       "mx"
     ],
-    "score": 431.5,
+    "score": 434.0,
     "release_date": "2026-12-18"
   },
   {
     "position": 2,
-    "title": "BbY WOW",
-    "artist": "KAROL G, Judeline & rusowsky",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2b/66/b2/2b66b26c-ab23-faa1-c4ee-06fa2cce8f76/26UM1IM00558.rgb.jpg/100x100bb.jpg",
+    "title": "LOS TUYOS SI",
+    "artist": "Feid & Álvaro Díaz",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/23/d4/64/23d4642a-b0ad-54c0-7787-c10221989781/26UM1IM59696.rgb.jpg/100x100bb.jpg",
     "genre": "Latina",
     "countries": [
       "cr",
-      "mx",
-      "us"
+      "mx"
     ],
-    "score": 423.0,
-    "release_date": "2026-08-05"
+    "score": 428.0,
+    "release_date": "2026-12-18"
   },
   {
     "position": 3,
@@ -36,24 +35,11 @@
       "cr",
       "mx"
     ],
-    "score": 418.5,
+    "score": 424.0,
     "release_date": "2026-12-18"
   },
   {
     "position": 4,
-    "title": "LOS TUYOS SI",
-    "artist": "Feid & Álvaro Díaz",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/23/d4/64/23d4642a-b0ad-54c0-7787-c10221989781/26UM1IM59696.rgb.jpg/100x100bb.jpg",
-    "genre": "Latina",
-    "countries": [
-      "cr",
-      "mx"
-    ],
-    "score": 417.5,
-    "release_date": "2026-12-18"
-  },
-  {
-    "position": 5,
     "title": "GS2 VOL 2",
     "artist": "Feid & Álvaro Díaz",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/23/d4/64/23d4642a-b0ad-54c0-7787-c10221989781/26UM1IM59696.rgb.jpg/100x100bb.jpg",
@@ -62,8 +48,22 @@
       "cr",
       "mx"
     ],
-    "score": 417.0,
+    "score": 423.0,
     "release_date": "2026-12-18"
+  },
+  {
+    "position": 5,
+    "title": "BbY WOW",
+    "artist": "KAROL G, Judeline & rusowsky",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2b/66/b2/2b66b26c-ab23-faa1-c4ee-06fa2cce8f76/26UM1IM00558.rgb.jpg/100x100bb.jpg",
+    "genre": "Latina",
+    "countries": [
+      "cr",
+      "mx",
+      "us"
+    ],
+    "score": 421.33,
+    "release_date": "2026-08-05"
   },
   {
     "position": 6,
@@ -75,7 +75,7 @@
       "cr",
       "mx"
     ],
-    "score": 411.0,
+    "score": 418.5,
     "release_date": "2026-12-18"
   },
   {
@@ -88,24 +88,11 @@
       "cr",
       "mx"
     ],
-    "score": 382.5,
+    "score": 381.5,
     "release_date": "2026-10-09"
   },
   {
     "position": 8,
-    "title": "Sexo Nama (feat. De La Rose)",
-    "artist": "Anuel AA",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/100x100bb.jpg",
-    "genre": "Latina",
-    "countries": [
-      "cr",
-      "mx"
-    ],
-    "score": 382.5,
-    "release_date": "2026-11-26"
-  },
-  {
-    "position": 9,
     "title": "DMX (Olivia La Flaka 2)",
     "artist": "Natanael Cano, Tito Double P, Victor Mendivil & Ovi",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d4/b0/e3/d4b0e348-acbd-e3a2-d592-ead283048a2f/196875103431.jpg/100x100bb.jpg",
@@ -117,6 +104,19 @@
     "release_date": "2026-12-17"
   },
   {
+    "position": 9,
+    "title": "Sexo Nama (feat. De La Rose)",
+    "artist": "Anuel AA",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/100x100bb.jpg",
+    "genre": "Latina",
+    "countries": [
+      "cr",
+      "mx"
+    ],
+    "score": 379.5,
+    "release_date": "2026-11-26"
+  },
+  {
     "position": 10,
     "title": "Suzuki",
     "artist": "Fuerza Regida",
@@ -126,7 +126,7 @@
       "cr",
       "mx"
     ],
-    "score": 365.5,
+    "score": 365.0,
     "release_date": "2026-10-08"
   },
   {
@@ -150,7 +150,7 @@
     "countries": [
       "cr"
     ],
-    "score": 352.0,
+    "score": 350.0,
     "release_date": "2026-11-26"
   },
   {
@@ -162,7 +162,7 @@
     "countries": [
       "cr"
     ],
-    "score": 350.0,
+    "score": 349.0,
     "release_date": "2026-11-26"
   },
   {
@@ -174,7 +174,7 @@
     "countries": [
       "cr"
     ],
-    "score": 348.0,
+    "score": 346.0,
     "release_date": "2026-11-26"
   },
   {
@@ -186,7 +186,7 @@
     "countries": [
       "cr"
     ],
-    "score": 348.0,
+    "score": 346.0,
     "release_date": "2026-11-26"
   },
   {
@@ -203,18 +203,6 @@
   },
   {
     "position": 17,
-    "title": "Maleantes",
-    "artist": "Yung Doggo, Daniel Castro, Haquil & PNATION",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0e/4a/0d/0e4a0df2-f35a-3929-f5ce-c2f352986973/artwork.jpg/100x100bb.jpg",
-    "genre": "Global",
-    "countries": [
-      "cr"
-    ],
-    "score": 251.0,
-    "release_date": "2026-12-07"
-  },
-  {
-    "position": 18,
     "title": "PAYDAY",
     "artist": "Wicked Outside & Victor Mendivil",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/11/8e/6b/118e6bad-541c-4eb8-a91d-d4c15a698416/823375628712_Cover.jpg/100x100bb.jpg",
@@ -222,23 +210,23 @@
     "countries": [
       "mx"
     ],
-    "score": 243.0,
+    "score": 251.0,
     "release_date": "2026-12-17"
   },
   {
-    "position": 19,
-    "title": "VOGUE (feat. Tame Impala & FKA twigs)",
-    "artist": "Don Toliver",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/100x100bb.jpg",
+    "position": 18,
+    "title": "Maleantes",
+    "artist": "Yung Doggo, Daniel Castro, Haquil & PNATION",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0e/4a/0d/0e4a0df2-f35a-3929-f5ce-c2f352986973/artwork.jpg/100x100bb.jpg",
     "genre": "Global",
     "countries": [
-      "us"
+      "cr"
     ],
-    "score": 230.0,
-    "release_date": "2026-12-03"
+    "score": 247.0,
+    "release_date": "2026-12-07"
   },
   {
-    "position": 20,
+    "position": 19,
     "title": "Ohtani",
     "artist": "Omar Camacho",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/74/76/9a/74769a16-96d8-a926-f334-dce76f2ae5a4/1200220591589.jpg/100x100bb.jpg",
@@ -246,7 +234,19 @@
     "countries": [
       "mx"
     ],
-    "score": 223.0,
+    "score": 232.0,
     "release_date": "2026-12-17"
+  },
+  {
+    "position": 20,
+    "title": "VOGUE (feat. Tame Impala & FKA twigs)",
+    "artist": "Don Toliver",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/100x100bb.jpg",
+    "genre": "Global",
+    "countries": [
+      "us"
+    ],
+    "score": 223.0,
+    "release_date": "2026-12-03"
   }
 ]
