@@ -10,7 +10,7 @@
       "mx",
       "us"
     ],
-    "score": 420.0,
+    "score": 419.0,
     "release_date": "2026-08-05"
   },
   {
@@ -23,7 +23,7 @@
       "cr",
       "mx"
     ],
-    "score": 418.0,
+    "score": 416.0,
     "release_date": "2026-12-18"
   },
   {
@@ -36,7 +36,7 @@
       "cr",
       "mx"
     ],
-    "score": 410.5,
+    "score": 408.0,
     "release_date": "2026-12-18"
   },
   {
@@ -49,7 +49,7 @@
       "cr",
       "mx"
     ],
-    "score": 400.0,
+    "score": 393.0,
     "release_date": "2026-12-18"
   },
   {
@@ -62,24 +62,11 @@
       "cr",
       "mx"
     ],
-    "score": 393.0,
+    "score": 386.0,
     "release_date": "2026-12-18"
   },
   {
     "position": 6,
-    "title": "Lagrimita",
-    "artist": "Feid & Álvaro Díaz",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/23/d4/64/23d4642a-b0ad-54c0-7787-c10221989781/26UM1IM59696.rgb.jpg/100x100bb.jpg",
-    "genre": "Latina",
-    "countries": [
-      "cr",
-      "mx"
-    ],
-    "score": 385.5,
-    "release_date": "2026-12-18"
-  },
-  {
-    "position": 7,
     "title": "DMX (Olivia La Flaka 2)",
     "artist": "Natanael Cano, Tito Double P, Victor Mendivil & Ovi",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d4/b0/e3/d4b0e348-acbd-e3a2-d592-ead283048a2f/196875103431.jpg/100x100bb.jpg",
@@ -91,7 +78,7 @@
     "release_date": "2026-12-17"
   },
   {
-    "position": 8,
+    "position": 7,
     "title": "Vuelve",
     "artist": "Anuel AA",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/43/2c/c3/432cc3a0-debd-4cec-67a1-8b3720402308/885288743814.jpg/100x100bb.jpg",
@@ -100,11 +87,11 @@
       "cr",
       "mx"
     ],
-    "score": 381.0,
+    "score": 380.0,
     "release_date": "2026-10-09"
   },
   {
-    "position": 9,
+    "position": 8,
     "title": "Suzuki",
     "artist": "Fuerza Regida",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/100x100bb.jpg",
@@ -113,11 +100,11 @@
       "cr",
       "mx"
     ],
-    "score": 365.0,
+    "score": 363.0,
     "release_date": "2026-10-08"
   },
   {
-    "position": 10,
+    "position": 9,
     "title": "Sexo Nama (feat. De La Rose)",
     "artist": "Anuel AA",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/100x100bb.jpg",
@@ -129,7 +116,7 @@
     "release_date": "2026-11-26"
   },
   {
-    "position": 11,
+    "position": 10,
     "title": "Es de Tejas",
     "artist": "Fuerza Regida",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/03/31/c4/0331c42c-8c7b-6322-f652-38a125b66f83/196875106548.jpg/100x100bb.jpg",
@@ -141,7 +128,7 @@
     "release_date": "2026-12-02"
   },
   {
-    "position": 12,
+    "position": 11,
     "title": "Se Tocó El T#tito Con Mi Gl*ck",
     "artist": "Anuel AA",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/100x100bb.jpg",
@@ -153,7 +140,7 @@
     "release_date": "2026-11-26"
   },
   {
-    "position": 13,
+    "position": 12,
     "title": "Neblina (feat. Ovy On the Drums)",
     "artist": "Anuel AA",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/100x100bb.jpg",
@@ -165,7 +152,7 @@
     "release_date": "2026-11-26"
   },
   {
-    "position": 14,
+    "position": 13,
     "title": "Los Diablos",
     "artist": "Anuel AA, Cosculluela & Chris Jedi",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/100x100bb.jpg",
@@ -173,8 +160,20 @@
     "countries": [
       "cr"
     ],
-    "score": 352.0,
+    "score": 351.0,
     "release_date": "2026-11-26"
+  },
+  {
+    "position": 14,
+    "title": "Lagrimita",
+    "artist": "Feid & Álvaro Díaz",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/23/d4/64/23d4642a-b0ad-54c0-7787-c10221989781/26UM1IM59696.rgb.jpg/100x100bb.jpg",
+    "genre": "Latina",
+    "countries": [
+      "cr"
+    ],
+    "score": 349.0,
+    "release_date": "2026-12-18"
   },
   {
     "position": 15,
@@ -221,7 +220,7 @@
     "countries": [
       "mx"
     ],
-    "score": 244.0,
+    "score": 242.0,
     "release_date": "2026-12-17"
   },
   {
@@ -233,7 +232,7 @@
     "countries": [
       "mx"
     ],
-    "score": 229.0,
+    "score": 223.0,
     "release_date": "2026-12-17"
   },
   {
@@ -245,7 +244,7 @@
     "countries": [
       "us"
     ],
-    "score": 216.0,
+    "score": 218.0,
     "release_date": "2026-12-03"
   }
 ]
