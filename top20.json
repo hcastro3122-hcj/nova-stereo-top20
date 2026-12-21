@@ -10,7 +10,7 @@
       "mx",
       "us"
     ],
-    "score": 417.33,
+    "score": 418.0,
     "release_date": "2026-08-05"
   },
   {
@@ -23,7 +23,7 @@
       "cr",
       "mx"
     ],
-    "score": 408.0,
+    "score": 409.0,
     "release_date": "2026-12-18"
   },
   {
@@ -36,7 +36,7 @@
       "cr",
       "mx"
     ],
-    "score": 395.5,
+    "score": 394.5,
     "release_date": "2026-12-18"
   },
   {
@@ -61,7 +61,7 @@
       "cr",
       "mx"
     ],
-    "score": 381.5,
+    "score": 380.5,
     "release_date": "2026-10-09"
   },
   {
@@ -74,7 +74,7 @@
       "cr",
       "mx"
     ],
-    "score": 368.5,
+    "score": 366.5,
     "release_date": "2026-10-08"
   },
   {
@@ -139,18 +139,6 @@
   },
   {
     "position": 12,
-    "title": "Dualingo",
-    "artist": "Feid & Álvaro Díaz",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/23/d4/64/23d4642a-b0ad-54c0-7787-c10221989781/26UM1IM59696.rgb.jpg/100x100bb.jpg",
-    "genre": "Latina",
-    "countries": [
-      "cr"
-    ],
-    "score": 347.0,
-    "release_date": "2026-12-18"
-  },
-  {
-    "position": 13,
     "title": "La Noche Perfecta",
     "artist": "Fuerza Regida & Neton Vega",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/03/31/c4/0331c42c-8c7b-6322-f652-38a125b66f83/196875106548.jpg/100x100bb.jpg",
@@ -162,6 +150,18 @@
     "release_date": "2026-12-01"
   },
   {
+    "position": 13,
+    "title": "Dualingo",
+    "artist": "Feid & Álvaro Díaz",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/23/d4/64/23d4642a-b0ad-54c0-7787-c10221989781/26UM1IM59696.rgb.jpg/100x100bb.jpg",
+    "genre": "Latina",
+    "countries": [
+      "cr"
+    ],
+    "score": 345.0,
+    "release_date": "2026-12-18"
+  },
+  {
     "position": 14,
     "title": "Marc Anthony",
     "artist": "Anuel AA",
@@ -170,7 +170,7 @@
     "countries": [
       "cr"
     ],
-    "score": 344.0,
+    "score": 343.0,
     "release_date": "2026-11-26"
   },
   {
@@ -206,7 +206,7 @@
     "countries": [
       "cr"
     ],
-    "score": 252.0,
+    "score": 251.0,
     "release_date": "2026-12-07"
   },
   {
@@ -218,7 +218,7 @@
     "countries": [
       "mx"
     ],
-    "score": 236.0,
+    "score": 235.0,
     "release_date": "2026-12-17"
   },
   {
@@ -230,7 +230,7 @@
     "countries": [
       "mx"
     ],
-    "score": 218.0,
+    "score": 216.0,
     "release_date": "2026-12-17"
   },
   {
@@ -242,7 +242,7 @@
     "countries": [
       "us"
     ],
-    "score": 212.0,
+    "score": 210.0,
     "release_date": "2026-12-03"
   }
 ]
