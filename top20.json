@@ -10,7 +10,7 @@
       "mx",
       "us"
     ],
-    "score": 419.0,
+    "score": 418.0,
     "release_date": "2026-08-05"
   },
   {
@@ -36,7 +36,7 @@
       "cr",
       "mx"
     ],
-    "score": 408.0,
+    "score": 405.5,
     "release_date": "2026-12-18"
   },
   {
@@ -49,7 +49,7 @@
       "cr",
       "mx"
     ],
-    "score": 393.0,
+    "score": 390.5,
     "release_date": "2026-12-18"
   },
   {
@@ -62,7 +62,7 @@
       "cr",
       "mx"
     ],
-    "score": 386.0,
+    "score": 383.5,
     "release_date": "2026-12-18"
   },
   {
@@ -87,7 +87,7 @@
       "cr",
       "mx"
     ],
-    "score": 380.0,
+    "score": 379.5,
     "release_date": "2026-10-09"
   },
   {
@@ -100,7 +100,7 @@
       "cr",
       "mx"
     ],
-    "score": 363.0,
+    "score": 366.0,
     "release_date": "2026-10-08"
   },
   {
@@ -165,18 +165,6 @@
   },
   {
     "position": 14,
-    "title": "Lagrimita",
-    "artist": "Feid & Álvaro Díaz",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/23/d4/64/23d4642a-b0ad-54c0-7787-c10221989781/26UM1IM59696.rgb.jpg/100x100bb.jpg",
-    "genre": "Latina",
-    "countries": [
-      "cr"
-    ],
-    "score": 349.0,
-    "release_date": "2026-12-18"
-  },
-  {
-    "position": 15,
     "title": "La Noche Perfecta",
     "artist": "Fuerza Regida & Neton Vega",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/03/31/c4/0331c42c-8c7b-6322-f652-38a125b66f83/196875106548.jpg/100x100bb.jpg",
@@ -184,8 +172,20 @@
     "countries": [
       "mx"
     ],
-    "score": 346.0,
+    "score": 347.0,
     "release_date": "2026-12-01"
+  },
+  {
+    "position": 15,
+    "title": "Lagrimita",
+    "artist": "Feid & Álvaro Díaz",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/23/d4/64/23d4642a-b0ad-54c0-7787-c10221989781/26UM1IM59696.rgb.jpg/100x100bb.jpg",
+    "genre": "Latina",
+    "countries": [
+      "cr"
+    ],
+    "score": 344.0,
+    "release_date": "2026-12-18"
   },
   {
     "position": 16,
@@ -220,7 +220,7 @@
     "countries": [
       "mx"
     ],
-    "score": 242.0,
+    "score": 241.0,
     "release_date": "2026-12-17"
   },
   {
@@ -244,7 +244,7 @@
     "countries": [
       "us"
     ],
-    "score": 218.0,
+    "score": 210.0,
     "release_date": "2026-12-03"
   }
 ]
