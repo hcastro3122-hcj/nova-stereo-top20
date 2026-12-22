@@ -10,7 +10,7 @@
       "mx",
       "us"
     ],
-    "score": 418.0,
+    "score": 417.33,
     "release_date": "2026-08-05"
   },
   {
@@ -23,7 +23,7 @@
       "cr",
       "mx"
     ],
-    "score": 409.0,
+    "score": 408.5,
     "release_date": "2026-12-18"
   },
   {
@@ -36,7 +36,7 @@
       "cr",
       "mx"
     ],
-    "score": 394.5,
+    "score": 394.0,
     "release_date": "2026-12-18"
   },
   {
@@ -61,7 +61,7 @@
       "cr",
       "mx"
     ],
-    "score": 380.5,
+    "score": 381.0,
     "release_date": "2026-10-09"
   },
   {
@@ -74,7 +74,7 @@
       "cr",
       "mx"
     ],
-    "score": 366.5,
+    "score": 366.0,
     "release_date": "2026-10-08"
   },
   {
@@ -158,7 +158,7 @@
     "countries": [
       "cr"
     ],
-    "score": 345.0,
+    "score": 344.0,
     "release_date": "2026-12-18"
   },
   {
@@ -170,7 +170,7 @@
     "countries": [
       "cr"
     ],
-    "score": 343.0,
+    "score": 342.0,
     "release_date": "2026-11-26"
   },
   {
@@ -199,18 +199,6 @@
   },
   {
     "position": 17,
-    "title": "Maleantes",
-    "artist": "Yung Doggo, Daniel Castro, Haquil & PNATION",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0e/4a/0d/0e4a0df2-f35a-3929-f5ce-c2f352986973/artwork.jpg/100x100bb.jpg",
-    "genre": "Global",
-    "countries": [
-      "cr"
-    ],
-    "score": 251.0,
-    "release_date": "2026-12-07"
-  },
-  {
-    "position": 18,
     "title": "PAYDAY",
     "artist": "Wicked Outside & Victor Mendivil",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/11/8e/6b/118e6bad-541c-4eb8-a91d-d4c15a698416/823375628712_Cover.jpg/100x100bb.jpg",
@@ -218,8 +206,20 @@
     "countries": [
       "mx"
     ],
-    "score": 235.0,
+    "score": 233.0,
     "release_date": "2026-12-17"
+  },
+  {
+    "position": 18,
+    "title": "Maleantes",
+    "artist": "Yung Doggo, Daniel Castro, Haquil & PNATION",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0e/4a/0d/0e4a0df2-f35a-3929-f5ce-c2f352986973/artwork.jpg/100x100bb.jpg",
+    "genre": "Global",
+    "countries": [
+      "cr"
+    ],
+    "score": 231.0,
+    "release_date": "2026-12-07"
   },
   {
     "position": 19,
@@ -230,7 +230,7 @@
     "countries": [
       "mx"
     ],
-    "score": 216.0,
+    "score": 215.0,
     "release_date": "2026-12-17"
   },
   {
