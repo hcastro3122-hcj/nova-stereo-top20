@@ -36,7 +36,7 @@
       "cr",
       "mx"
     ],
-    "score": 386.0,
+    "score": 384.5,
     "release_date": "2026-12-18"
   },
   {
@@ -49,7 +49,7 @@
       "cr",
       "mx"
     ],
-    "score": 382.0,
+    "score": 381.5,
     "release_date": "2026-10-09"
   },
   {
@@ -61,7 +61,7 @@
     "countries": [
       "mx"
     ],
-    "score": 382.0,
+    "score": 381.0,
     "release_date": "2026-12-17"
   },
   {
@@ -147,7 +147,7 @@
     "countries": [
       "mx"
     ],
-    "score": 347.0,
+    "score": 348.0,
     "release_date": "2026-12-01"
   },
   {
@@ -159,7 +159,7 @@
     "countries": [
       "cr"
     ],
-    "score": 343.0,
+    "score": 342.0,
     "release_date": "2026-12-18"
   },
   {
@@ -171,7 +171,7 @@
     "countries": [
       "cr"
     ],
-    "score": 341.0,
+    "score": 342.0,
     "release_date": "2026-11-26"
   },
   {
@@ -183,7 +183,7 @@
     "countries": [
       "mx"
     ],
-    "score": 341.0,
+    "score": 342.0,
     "release_date": "2026-11-19"
   },
   {
@@ -195,7 +195,7 @@
     "countries": [
       "cr"
     ],
-    "score": 340.0,
+    "score": 339.0,
     "release_date": "2026-11-26"
   },
   {
@@ -224,18 +224,6 @@
   },
   {
     "position": 19,
-    "title": "VOGUE (feat. Tame Impala & FKA twigs)",
-    "artist": "Don Toliver",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/100x100bb.jpg",
-    "genre": "Global",
-    "countries": [
-      "us"
-    ],
-    "score": 211.0,
-    "release_date": "2026-12-03"
-  },
-  {
-    "position": 20,
     "title": "LNMLDM",
     "artist": "Hades66",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/75/78/eb/7578eb81-b6b9-8d1c-35cc-65c68f00858f/711641415565.jpg/100x100bb.jpg",
@@ -243,7 +231,19 @@
     "countries": [
       "cr"
     ],
-    "score": 208.0,
+    "score": 207.0,
+    "release_date": "2026-12-03"
+  },
+  {
+    "position": 20,
+    "title": "VOGUE (feat. Tame Impala & FKA twigs)",
+    "artist": "Don Toliver",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/100x100bb.jpg",
+    "genre": "Global",
+    "countries": [
+      "us"
+    ],
+    "score": 207.0,
     "release_date": "2026-12-03"
   }
 ]
