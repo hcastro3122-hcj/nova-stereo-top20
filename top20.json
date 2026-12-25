@@ -10,7 +10,7 @@
       "mx",
       "us"
     ],
-    "score": 406.33,
+    "score": 404.0,
     "release_date": "2026-08-05"
   },
   {
@@ -35,7 +35,7 @@
       "cr",
       "mx"
     ],
-    "score": 378.0,
+    "score": 377.0,
     "release_date": "2026-10-09"
   },
   {
@@ -52,19 +52,6 @@
   },
   {
     "position": 5,
-    "title": "Suzuki",
-    "artist": "Fuerza Regida",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/100x100bb.jpg",
-    "genre": "Latina",
-    "countries": [
-      "cr",
-      "mx"
-    ],
-    "score": 355.0,
-    "release_date": "2026-10-08"
-  },
-  {
-    "position": 6,
     "title": "La Noche Perfecta",
     "artist": "Fuerza Regida & Neton Vega",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/03/31/c4/0331c42c-8c7b-6322-f652-38a125b66f83/196875106548.jpg/100x100bb.jpg",
@@ -74,6 +61,19 @@
     ],
     "score": 355.0,
     "release_date": "2026-12-01"
+  },
+  {
+    "position": 6,
+    "title": "Suzuki",
+    "artist": "Fuerza Regida",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/100x100bb.jpg",
+    "genre": "Latina",
+    "countries": [
+      "cr",
+      "mx"
+    ],
+    "score": 354.5,
+    "release_date": "2026-10-08"
   },
   {
     "position": 7,
@@ -96,7 +96,7 @@
     "countries": [
       "cr"
     ],
-    "score": 350.0,
+    "score": 351.0,
     "release_date": "2026-11-26"
   },
   {
@@ -144,7 +144,7 @@
     "countries": [
       "cr"
     ],
-    "score": 321.0,
+    "score": 320.0,
     "release_date": "2026-11-26"
   },
   {
@@ -180,7 +180,7 @@
     "countries": [
       "mx"
     ],
-    "score": 313.0,
+    "score": 312.0,
     "release_date": "2026-12-02"
   },
   {
@@ -192,7 +192,7 @@
     "countries": [
       "mx"
     ],
-    "score": 310.0,
+    "score": 308.0,
     "release_date": "2026-12-02"
   },
   {
@@ -216,7 +216,7 @@
     "countries": [
       "mx"
     ],
-    "score": 187.0,
+    "score": 186.0,
     "release_date": "2026-11-19"
   },
   {
@@ -228,7 +228,7 @@
     "countries": [
       "mx"
     ],
-    "score": 181.0,
+    "score": 183.0,
     "release_date": "2026-12-17"
   },
   {
@@ -240,7 +240,7 @@
     "countries": [
       "mx"
     ],
-    "score": 179.0,
+    "score": 177.0,
     "release_date": "2026-10-22"
   }
 ]
