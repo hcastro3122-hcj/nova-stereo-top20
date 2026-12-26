@@ -10,7 +10,7 @@
       "mx",
       "us"
     ],
-    "score": 404.0,
+    "score": 396.67,
     "release_date": "2026-08-05"
   },
   {
@@ -22,7 +22,7 @@
     "countries": [
       "mx"
     ],
-    "score": 379.0,
+    "score": 380.0,
     "release_date": "2026-12-17"
   },
   {
@@ -35,7 +35,7 @@
       "cr",
       "mx"
     ],
-    "score": 377.0,
+    "score": 377.5,
     "release_date": "2026-10-09"
   },
   {
@@ -52,6 +52,19 @@
   },
   {
     "position": 5,
+    "title": "Suzuki",
+    "artist": "Fuerza Regida",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/100x100bb.jpg",
+    "genre": "Latina",
+    "countries": [
+      "cr",
+      "mx"
+    ],
+    "score": 356.0,
+    "release_date": "2026-10-08"
+  },
+  {
+    "position": 6,
     "title": "La Noche Perfecta",
     "artist": "Fuerza Regida & Neton Vega",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/03/31/c4/0331c42c-8c7b-6322-f652-38a125b66f83/196875106548.jpg/100x100bb.jpg",
@@ -61,19 +74,6 @@
     ],
     "score": 355.0,
     "release_date": "2026-12-01"
-  },
-  {
-    "position": 6,
-    "title": "Suzuki",
-    "artist": "Fuerza Regida",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/100x100bb.jpg",
-    "genre": "Latina",
-    "countries": [
-      "cr",
-      "mx"
-    ],
-    "score": 354.5,
-    "release_date": "2026-10-08"
   },
   {
     "position": 7,
@@ -96,7 +96,7 @@
     "countries": [
       "cr"
     ],
-    "score": 351.0,
+    "score": 350.0,
     "release_date": "2026-11-26"
   },
   {
@@ -120,7 +120,7 @@
     "countries": [
       "cr"
     ],
-    "score": 344.0,
+    "score": 346.0,
     "release_date": "2026-11-26"
   },
   {
@@ -137,6 +137,18 @@
   },
   {
     "position": 12,
+    "title": "Por Mujeres Cómo Tú",
+    "artist": "Fuerza Regida",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/03/31/c4/0331c42c-8c7b-6322-f652-38a125b66f83/196875106548.jpg/100x100bb.jpg",
+    "genre": "Latina",
+    "countries": [
+      "mx"
+    ],
+    "score": 321.0,
+    "release_date": "2026-12-02"
+  },
+  {
+    "position": 13,
     "title": "Instagram (feat. Blessd & Wisin)",
     "artist": "Anuel AA",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/100x100bb.jpg",
@@ -146,18 +158,6 @@
     ],
     "score": 320.0,
     "release_date": "2026-11-26"
-  },
-  {
-    "position": 13,
-    "title": "Por Mujeres Cómo Tú",
-    "artist": "Fuerza Regida",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/03/31/c4/0331c42c-8c7b-6322-f652-38a125b66f83/196875106548.jpg/100x100bb.jpg",
-    "genre": "Latina",
-    "countries": [
-      "mx"
-    ],
-    "score": 320.0,
-    "release_date": "2026-12-02"
   },
   {
     "position": 14,
@@ -180,7 +180,7 @@
     "countries": [
       "mx"
     ],
-    "score": 312.0,
+    "score": 314.0,
     "release_date": "2026-12-02"
   },
   {
@@ -192,7 +192,7 @@
     "countries": [
       "mx"
     ],
-    "score": 308.0,
+    "score": 309.0,
     "release_date": "2026-12-02"
   },
   {
@@ -216,7 +216,7 @@
     "countries": [
       "mx"
     ],
-    "score": 186.0,
+    "score": 189.0,
     "release_date": "2026-11-19"
   },
   {
@@ -228,19 +228,19 @@
     "countries": [
       "mx"
     ],
-    "score": 183.0,
+    "score": 185.0,
     "release_date": "2026-12-17"
   },
   {
     "position": 20,
-    "title": "Niña Mafia",
-    "artist": "Victor Mendivil",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a6/d8/31/a6d831af-322c-57e3-a470-5acc23dd84c1/1963625067621_cover.jpg/100x100bb.jpg",
+    "title": "LNMLDM",
+    "artist": "Hades66",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/75/78/eb/7578eb81-b6b9-8d1c-35cc-65c68f00858f/711641415565.jpg/100x100bb.jpg",
     "genre": "Global",
     "countries": [
-      "mx"
+      "cr"
     ],
-    "score": 177.0,
-    "release_date": "2026-10-22"
+    "score": 180.0,
+    "release_date": "2026-12-03"
   }
 ]
