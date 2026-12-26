@@ -10,11 +10,24 @@
       "mx",
       "us"
     ],
-    "score": 396.67,
+    "score": 402.0,
     "release_date": "2026-08-05"
   },
   {
     "position": 2,
+    "title": "Vuelve",
+    "artist": "Anuel AA",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/43/2c/c3/432cc3a0-debd-4cec-67a1-8b3720402308/885288743814.jpg/100x100bb.jpg",
+    "genre": "Latina",
+    "countries": [
+      "cr",
+      "mx"
+    ],
+    "score": 380.0,
+    "release_date": "2026-10-09"
+  },
+  {
+    "position": 3,
     "title": "DMX (Olivia La Flaka 2)",
     "artist": "Natanael Cano, Tito Double P, Victor Mendivil & Ovi",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d4/b0/e3/d4b0e348-acbd-e3a2-d592-ead283048a2f/196875103431.jpg/100x100bb.jpg",
@@ -26,20 +39,20 @@
     "release_date": "2026-12-17"
   },
   {
-    "position": 3,
-    "title": "Vuelve",
-    "artist": "Anuel AA",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/43/2c/c3/432cc3a0-debd-4cec-67a1-8b3720402308/885288743814.jpg/100x100bb.jpg",
+    "position": 4,
+    "title": "Suzuki",
+    "artist": "Fuerza Regida",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/100x100bb.jpg",
     "genre": "Latina",
     "countries": [
       "cr",
       "mx"
     ],
-    "score": 377.5,
-    "release_date": "2026-10-09"
+    "score": 365.0,
+    "release_date": "2026-10-08"
   },
   {
-    "position": 4,
+    "position": 5,
     "title": "Es de Tejas",
     "artist": "Fuerza Regida",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/03/31/c4/0331c42c-8c7b-6322-f652-38a125b66f83/196875106548.jpg/100x100bb.jpg",
@@ -51,20 +64,20 @@
     "release_date": "2026-12-02"
   },
   {
-    "position": 5,
-    "title": "Suzuki",
+    "position": 6,
+    "title": "Por Mujeres Cómo Tú",
     "artist": "Fuerza Regida",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/100x100bb.jpg",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/03/31/c4/0331c42c-8c7b-6322-f652-38a125b66f83/196875106548.jpg/100x100bb.jpg",
     "genre": "Latina",
     "countries": [
       "cr",
       "mx"
     ],
-    "score": 356.0,
-    "release_date": "2026-10-08"
+    "score": 360.0,
+    "release_date": "2026-12-02"
   },
   {
-    "position": 6,
+    "position": 7,
     "title": "La Noche Perfecta",
     "artist": "Fuerza Regida & Neton Vega",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/03/31/c4/0331c42c-8c7b-6322-f652-38a125b66f83/196875106548.jpg/100x100bb.jpg",
@@ -72,11 +85,11 @@
     "countries": [
       "mx"
     ],
-    "score": 355.0,
+    "score": 357.0,
     "release_date": "2026-12-01"
   },
   {
-    "position": 7,
+    "position": 8,
     "title": "Sexo Nama (feat. De La Rose)",
     "artist": "Anuel AA",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/100x100bb.jpg",
@@ -84,19 +97,7 @@
     "countries": [
       "cr"
     ],
-    "score": 352.0,
-    "release_date": "2026-11-26"
-  },
-  {
-    "position": 8,
-    "title": "Se Tocó El T#tito Con Mi Gl*ck",
-    "artist": "Anuel AA",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/100x100bb.jpg",
-    "genre": "Latina",
-    "countries": [
-      "cr"
-    ],
-    "score": 350.0,
+    "score": 356.0,
     "release_date": "2026-11-26"
   },
   {
@@ -108,11 +109,23 @@
     "countries": [
       "cr"
     ],
-    "score": 349.0,
+    "score": 354.0,
     "release_date": "2026-11-26"
   },
   {
     "position": 10,
+    "title": "Se Tocó El T#tito Con Mi Gl*ck",
+    "artist": "Anuel AA",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/100x100bb.jpg",
+    "genre": "Latina",
+    "countries": [
+      "cr"
+    ],
+    "score": 352.0,
+    "release_date": "2026-11-26"
+  },
+  {
+    "position": 11,
     "title": "Los Diablos",
     "artist": "Anuel AA, Cosculluela & Chris Jedi",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/100x100bb.jpg",
@@ -124,7 +137,7 @@
     "release_date": "2026-11-26"
   },
   {
-    "position": 11,
+    "position": 12,
     "title": "ATRAVESAO",
     "artist": "Rey Quinto & Peso Pluma",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4a/cb/70/4acb70a7-1dab-7ec5-4e03-a69ffd7dd150/1200220429264.jpg/100x100bb.jpg",
@@ -136,18 +149,6 @@
     "release_date": "2026-11-19"
   },
   {
-    "position": 12,
-    "title": "Por Mujeres Cómo Tú",
-    "artist": "Fuerza Regida",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/03/31/c4/0331c42c-8c7b-6322-f652-38a125b66f83/196875106548.jpg/100x100bb.jpg",
-    "genre": "Latina",
-    "countries": [
-      "mx"
-    ],
-    "score": 321.0,
-    "release_date": "2026-12-02"
-  },
-  {
     "position": 13,
     "title": "Instagram (feat. Blessd & Wisin)",
     "artist": "Anuel AA",
@@ -156,7 +157,7 @@
     "countries": [
       "cr"
     ],
-    "score": 320.0,
+    "score": 329.0,
     "release_date": "2026-11-26"
   },
   {
@@ -168,7 +169,7 @@
     "countries": [
       "mx"
     ],
-    "score": 318.0,
+    "score": 319.0,
     "release_date": "2026-10-23"
   },
   {
@@ -180,7 +181,7 @@
     "countries": [
       "mx"
     ],
-    "score": 314.0,
+    "score": 312.0,
     "release_date": "2026-12-02"
   },
   {
@@ -192,7 +193,7 @@
     "countries": [
       "mx"
     ],
-    "score": 309.0,
+    "score": 310.0,
     "release_date": "2026-12-02"
   },
   {
@@ -204,11 +205,23 @@
     "countries": [
       "cr"
     ],
-    "score": 229.0,
+    "score": 233.0,
     "release_date": "2026-12-07"
   },
   {
     "position": 18,
+    "title": "SIETE",
+    "artist": "Clave Especial",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6c/bb/58/6cbb5807-6f89-5412-0a71-a79dc14e6f2d/823375659396_Cover.jpg/100x100bb.jpg",
+    "genre": "Global",
+    "countries": [
+      "mx"
+    ],
+    "score": 197.0,
+    "release_date": "2026-12-21"
+  },
+  {
+    "position": 19,
     "title": "INCREIBLE (feat. Tito Double P)",
     "artist": "Rey Quinto",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4a/cb/70/4acb70a7-1dab-7ec5-4e03-a69ffd7dd150/1200220429264.jpg/100x100bb.jpg",
@@ -216,20 +229,8 @@
     "countries": [
       "mx"
     ],
-    "score": 189.0,
+    "score": 194.0,
     "release_date": "2026-11-19"
-  },
-  {
-    "position": 19,
-    "title": "PAYDAY",
-    "artist": "Wicked Outside & Victor Mendivil",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/11/8e/6b/118e6bad-541c-4eb8-a91d-d4c15a698416/823375628712_Cover.jpg/100x100bb.jpg",
-    "genre": "Global",
-    "countries": [
-      "mx"
-    ],
-    "score": 185.0,
-    "release_date": "2026-12-17"
   },
   {
     "position": 20,
@@ -240,7 +241,7 @@
     "countries": [
       "cr"
     ],
-    "score": 180.0,
+    "score": 193.0,
     "release_date": "2026-12-03"
   }
 ]
