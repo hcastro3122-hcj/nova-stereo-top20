@@ -10,7 +10,7 @@
       "mx",
       "us"
     ],
-    "score": 402.67,
+    "score": 405.0,
     "release_date": "2026-08-05"
   },
   {
@@ -23,7 +23,7 @@
       "cr",
       "mx"
     ],
-    "score": 380.5,
+    "score": 380.0,
     "release_date": "2026-10-09"
   },
   {
@@ -48,7 +48,7 @@
       "cr",
       "mx"
     ],
-    "score": 361.0,
+    "score": 362.0,
     "release_date": "2026-10-08"
   },
   {
@@ -157,7 +157,7 @@
     "countries": [
       "cr"
     ],
-    "score": 329.0,
+    "score": 330.0,
     "release_date": "2026-11-26"
   },
   {
@@ -181,20 +181,20 @@
     "countries": [
       "mx"
     ],
-    "score": 309.0,
+    "score": 307.0,
     "release_date": "2026-12-02"
   },
   {
     "position": 16,
-    "title": "Sentimental",
-    "artist": "Fuerza Regida",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/03/31/c4/0331c42c-8c7b-6322-f652-38a125b66f83/196875106548.jpg/100x100bb.jpg",
+    "title": "Romansexx del Ruido",
+    "artist": "Feid & Álvaro Díaz",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/23/d4/64/23d4642a-b0ad-54c0-7787-c10221989781/26UM1IM59696.rgb.jpg/100x100bb.jpg",
     "genre": "Latina",
     "countries": [
-      "mx"
+      "cr"
     ],
-    "score": 307.0,
-    "release_date": "2026-12-02"
+    "score": 306.0,
+    "release_date": "2026-12-18"
   },
   {
     "position": 17,
@@ -210,15 +210,15 @@
   },
   {
     "position": 18,
-    "title": "LNMLDM",
-    "artist": "Hades66",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/75/78/eb/7578eb81-b6b9-8d1c-35cc-65c68f00858f/711641415565.jpg/100x100bb.jpg",
+    "title": "SIETE",
+    "artist": "Clave Especial",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6c/bb/58/6cbb5807-6f89-5412-0a71-a79dc14e6f2d/823375659396_Cover.jpg/100x100bb.jpg",
     "genre": "Global",
     "countries": [
-      "cr"
+      "mx"
     ],
-    "score": 194.0,
-    "release_date": "2026-12-03"
+    "score": 196.0,
+    "release_date": "2026-12-21"
   },
   {
     "position": 19,
@@ -229,19 +229,19 @@
     "countries": [
       "mx"
     ],
-    "score": 194.0,
+    "score": 193.0,
     "release_date": "2026-11-19"
   },
   {
     "position": 20,
-    "title": "SIETE",
-    "artist": "Clave Especial",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6c/bb/58/6cbb5807-6f89-5412-0a71-a79dc14e6f2d/823375659396_Cover.jpg/100x100bb.jpg",
+    "title": "PAYDAY",
+    "artist": "Wicked Outside & Victor Mendivil",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/11/8e/6b/118e6bad-541c-4eb8-a91d-d4c15a698416/823375628712_Cover.jpg/100x100bb.jpg",
     "genre": "Global",
     "countries": [
       "mx"
     ],
-    "score": 194.0,
-    "release_date": "2026-12-21"
+    "score": 190.0,
+    "release_date": "2026-12-17"
   }
 ]
