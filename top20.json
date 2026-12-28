@@ -10,7 +10,7 @@
       "mx",
       "us"
     ],
-    "score": 423.33,
+    "score": 425.67,
     "release_date": "2026-08-05"
   },
   {
@@ -23,7 +23,7 @@
       "cr",
       "mx"
     ],
-    "score": 380.0,
+    "score": 382.5,
     "release_date": "2026-10-09"
   },
   {
@@ -40,6 +40,19 @@
   },
   {
     "position": 4,
+    "title": "Es de Tejas",
+    "artist": "Fuerza Regida",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/03/31/c4/0331c42c-8c7b-6322-f652-38a125b66f83/196875106548.jpg/100x100bb.jpg",
+    "genre": "Latina",
+    "countries": [
+      "cr",
+      "mx"
+    ],
+    "score": 376.0,
+    "release_date": "2026-12-02"
+  },
+  {
+    "position": 5,
     "title": "Suzuki",
     "artist": "Fuerza Regida",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/100x100bb.jpg",
@@ -48,20 +61,8 @@
       "cr",
       "mx"
     ],
-    "score": 366.5,
+    "score": 369.0,
     "release_date": "2026-10-08"
-  },
-  {
-    "position": 5,
-    "title": "Es de Tejas",
-    "artist": "Fuerza Regida",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/03/31/c4/0331c42c-8c7b-6322-f652-38a125b66f83/196875106548.jpg/100x100bb.jpg",
-    "genre": "Latina",
-    "countries": [
-      "mx"
-    ],
-    "score": 361.0,
-    "release_date": "2026-12-02"
   },
   {
     "position": 6,
@@ -72,11 +73,24 @@
     "countries": [
       "mx"
     ],
-    "score": 356.0,
+    "score": 354.0,
     "release_date": "2026-12-01"
   },
   {
     "position": 7,
+    "title": "Neblina (feat. Ovy On the Drums)",
+    "artist": "Anuel AA",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/100x100bb.jpg",
+    "genre": "Latina",
+    "countries": [
+      "cr",
+      "mx"
+    ],
+    "score": 352.0,
+    "release_date": "2026-11-26"
+  },
+  {
+    "position": 8,
     "title": "ATRAVESAO",
     "artist": "Rey Quinto & Peso Pluma",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4a/cb/70/4acb70a7-1dab-7ec5-4e03-a69ffd7dd150/1200220429264.jpg/100x100bb.jpg",
@@ -88,7 +102,7 @@
     "release_date": "2026-11-19"
   },
   {
-    "position": 8,
+    "position": 9,
     "title": "Sexo Nama (feat. De La Rose)",
     "artist": "Anuel AA",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/100x100bb.jpg",
@@ -96,19 +110,7 @@
     "countries": [
       "cr"
     ],
-    "score": 335.0,
-    "release_date": "2026-11-26"
-  },
-  {
-    "position": 9,
-    "title": "Neblina (feat. Ovy On the Drums)",
-    "artist": "Anuel AA",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/100x100bb.jpg",
-    "genre": "Latina",
-    "countries": [
-      "cr"
-    ],
-    "score": 334.0,
+    "score": 336.0,
     "release_date": "2026-11-26"
   },
   {
@@ -120,7 +122,7 @@
     "countries": [
       "cr"
     ],
-    "score": 333.0,
+    "score": 334.0,
     "release_date": "2026-11-26"
   },
   {
@@ -132,7 +134,7 @@
     "countries": [
       "cr"
     ],
-    "score": 328.0,
+    "score": 329.0,
     "release_date": "2026-11-26"
   },
   {
@@ -168,7 +170,7 @@
     "countries": [
       "mx"
     ],
-    "score": 314.0,
+    "score": 313.0,
     "release_date": "2026-12-02"
   },
   {
@@ -180,7 +182,7 @@
     "countries": [
       "cr"
     ],
-    "score": 307.0,
+    "score": 308.0,
     "release_date": "2026-10-21"
   },
   {
@@ -192,7 +194,7 @@
     "countries": [
       "cr"
     ],
-    "score": 303.0,
+    "score": 305.0,
     "release_date": "2026-12-18"
   },
   {
@@ -204,7 +206,7 @@
     "countries": [
       "cr"
     ],
-    "score": 233.0,
+    "score": 234.0,
     "release_date": "2026-12-07"
   },
   {
@@ -216,7 +218,7 @@
     "countries": [
       "us"
     ],
-    "score": 224.0,
+    "score": 231.0,
     "release_date": "2026-12-03"
   },
   {
@@ -240,7 +242,7 @@
     "countries": [
       "us"
     ],
-    "score": 206.0,
+    "score": 211.0,
     "release_date": "2026-12-03"
   }
 ]
