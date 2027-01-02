@@ -36,23 +36,11 @@
       "cr",
       "mx"
     ],
-    "score": 363.0,
+    "score": 366.0,
     "release_date": "2026-10-08"
   },
   {
     "position": 4,
-    "title": "Es de Tejas",
-    "artist": "Fuerza Regida",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/03/31/c4/0331c42c-8c7b-6322-f652-38a125b66f83/196875106548.jpg/100x100bb.jpg",
-    "genre": "Latina",
-    "countries": [
-      "mx"
-    ],
-    "score": 362.0,
-    "release_date": "2026-12-02"
-  },
-  {
-    "position": 5,
     "title": "DMX (Olivia La Flaka 2)",
     "artist": "Natanael Cano, Tito Double P, Victor Mendivil & Ovi",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d4/b0/e3/d4b0e348-acbd-e3a2-d592-ead283048a2f/196875103431.jpg/100x100bb.jpg",
@@ -64,20 +52,19 @@
     "release_date": "2026-12-17"
   },
   {
-    "position": 6,
-    "title": "Por Mujeres Cómo Tú",
+    "position": 5,
+    "title": "Es de Tejas",
     "artist": "Fuerza Regida",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/03/31/c4/0331c42c-8c7b-6322-f652-38a125b66f83/196875106548.jpg/100x100bb.jpg",
     "genre": "Latina",
     "countries": [
-      "cr",
       "mx"
     ],
-    "score": 354.5,
+    "score": 342.0,
     "release_date": "2026-12-02"
   },
   {
-    "position": 7,
+    "position": 6,
     "title": "ATRAVESAO",
     "artist": "Rey Quinto & Peso Pluma",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4a/cb/70/4acb70a7-1dab-7ec5-4e03-a69ffd7dd150/1200220429264.jpg/100x100bb.jpg",
@@ -89,7 +76,7 @@
     "release_date": "2026-11-19"
   },
   {
-    "position": 8,
+    "position": 7,
     "title": "Neblina (feat. Ovy On the Drums)",
     "artist": "Anuel AA",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/100x100bb.jpg",
@@ -99,6 +86,19 @@
     ],
     "score": 335.0,
     "release_date": "2026-11-26"
+  },
+  {
+    "position": 8,
+    "title": "Por Mujeres Cómo Tú",
+    "artist": "Fuerza Regida",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/03/31/c4/0331c42c-8c7b-6322-f652-38a125b66f83/196875106548.jpg/100x100bb.jpg",
+    "genre": "Latina",
+    "countries": [
+      "cr",
+      "mx"
+    ],
+    "score": 334.5,
+    "release_date": "2026-12-02"
   },
   {
     "position": 9,
@@ -162,18 +162,6 @@
   },
   {
     "position": 14,
-    "title": "Y Todo Para Qué",
-    "artist": "Fuerza Regida",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/03/31/c4/0331c42c-8c7b-6322-f652-38a125b66f83/196875106548.jpg/100x100bb.jpg",
-    "genre": "Latina",
-    "countries": [
-      "mx"
-    ],
-    "score": 306.0,
-    "release_date": "2026-12-02"
-  },
-  {
-    "position": 15,
     "title": "Te Imagino",
     "artist": "Myke Towers",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5e/01/e0/5e01e0f6-91a6-d923-2495-855a4610485f/1200220330331.jpg/100x100bb.jpg",
@@ -185,15 +173,27 @@
     "release_date": "2026-10-21"
   },
   {
+    "position": 15,
+    "title": "Instagram (feat. Blessd & Wisin)",
+    "artist": "Anuel AA",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/100x100bb.jpg",
+    "genre": "Latina",
+    "countries": [
+      "cr"
+    ],
+    "score": 291.0,
+    "release_date": "2026-11-26"
+  },
+  {
     "position": 16,
-    "title": "Sentimental",
+    "title": "Y Todo Para Qué",
     "artist": "Fuerza Regida",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/03/31/c4/0331c42c-8c7b-6322-f652-38a125b66f83/196875106548.jpg/100x100bb.jpg",
     "genre": "Latina",
     "countries": [
       "mx"
     ],
-    "score": 303.0,
+    "score": 288.0,
     "release_date": "2026-12-02"
   },
   {
@@ -205,7 +205,7 @@
     "countries": [
       "mx"
     ],
-    "score": 234.0,
+    "score": 236.0,
     "release_date": "2026-12-21"
   },
   {
@@ -229,7 +229,7 @@
     "countries": [
       "us"
     ],
-    "score": 232.0,
+    "score": 231.0,
     "release_date": "2026-12-03"
   },
   {
@@ -241,7 +241,7 @@
     "countries": [
       "us"
     ],
-    "score": 208.0,
+    "score": 210.0,
     "release_date": "2026-12-03"
   }
 ]
